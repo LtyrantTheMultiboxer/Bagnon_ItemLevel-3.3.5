@@ -1,6 +1,12 @@
 # Bagnon_ItemLevel — WotLK 3.3.5a Backport
 <img width="1024" height="1024" alt="Bagnon_ItemLevel" src="https://github.com/user-attachments/assets/3e43ec3c-4fca-4f68-9163-77fd8ae1fe88" />
 
+# BEFORE #
+<img width="415" height="81" alt="Bagnon item_level Before" src="https://github.com/user-attachments/assets/4fba6307-595c-463a-858e-eb96f2b78496" />
+
+# AFTER #
+<img width="411" height="82" alt="Bagnon item_level After" src="https://github.com/user-attachments/assets/a730bf4a-fe39-4a1e-bbff-82f5f2db75f3" />
+
 **Original Addon:** Lars "Goldpaw" Norberg  
 **Backported for WotLK 3.3.5a by:** xLT69x  
 **Server:** Warmane Icecrown (WotLK 3.3.5a)
