@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: Bagnon |cffa335eeItemLevel|r
+## Author: Lars "Goldpaw" Norberg
+## Notes: |cff666666Original by Lars "Goldpaw" Norberg|r |n|cffffffffBackported to WotLK 3.3.5a by xLT69x|r |n|cff888888(Warmane Icecrown)|r|n|n|cffffffffA simple Bagnon plugin that displays |nthe itemlevel of your equipable gear.|r
+## RequiredDeps: Bagnon
+## Version: 1.0-wotlk
+## X-License: The MIT License (MIT)
+## X-Category: Inventory
+
+main.lua
